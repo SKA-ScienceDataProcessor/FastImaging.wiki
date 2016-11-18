@@ -2,4 +2,4 @@ Welcome to the FastImaging wiki!
 
 # Table of contents
 
-TBD
+* [Debian "Testing" how to](../Debian-"Testing"-how-to)
